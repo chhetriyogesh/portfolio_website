@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio and academic profile of Yogesh Singh Dhami, BBA student at Liberty College, Kathmandu.">
+  <title>Yogesh Singh Dhami | Personal Portfolio</title>
+  <style>
+    :root {
+      --ink: #18212b;
+      --muted: #66717d;
+      --line: #e6e9ed;
+      --accent: #245b54;
+      --paper: #ffffff;
+      --soft: #f5f7f6;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--soft);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    .page { width: min(900px, calc(100% - 36px)); margin: 42px auto; }
+    .sheet {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 18px 55px rgba(20, 35, 32, .06);
+    }
+    header { padding: 54px 64px 42px; border-bottom: 1px solid var(--line); }
+    .eyebrow {
+      color: var(--accent); font-size: .75rem; font-weight: 750;
+      letter-spacing: .16em; text-transform: uppercase; margin: 0 0 14px;
+    }
+    h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.08; letter-spacing: -.055em; margin: 0; }
+    .subtitle { color: var(--muted); font-size: 1.08rem; margin: 16px 0 0; }
+    .intro { max-width: 620px; color: #4d5964; margin: 22px 0 0; }
+    nav { display: flex; flex-wrap: wrap; gap: 22px; margin-top: 28px; }
+    nav a { color: var(--accent); text-decoration: none; font-size: .88rem; font-weight: 650; }
+    nav a:hover { text-decoration: underline; }
+    main { padding: 10px 64px 54px; }
+    section { padding-top: 34px; }
+    h2 {
+      font-size: .78rem; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--accent); margin: 0 0 20px;
+    }
+    .education-item { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 0 0 20px; }
+    .education-item + .education-item { border-top: 1px solid var(--line); padding-top: 20px; }
+    .school { font-weight: 700; margin: 0; }
+    .detail { color: var(--muted); margin: 3px 0 0; font-size: .94rem; }
+    .tag { color: var(--accent); background: #edf4f1; border-radius: 999px; padding: 5px 11px; font-size: .75rem; font-weight: 700; height: fit-content; white-space: nowrap; }
+    .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .skill {
+      border: 1px solid var(--line); border-radius: 10px; padding: 13px 15px;
+      color: #35414b; font-size: .93rem; background: #fff;
+    }
+    .skill strong { display: block; color: var(--ink); font-size: .92rem; margin-bottom: 2px; }
+    .note { color: var(--muted); font-size: .9rem; margin: 16px 0 0; }
+    footer {
+      border-top: 1px solid var(--line); padding: 20px 64px;
+      color: var(--muted); font-size: .82rem; display: flex; justify-content: space-between; gap: 12px;
+    }
+    @media (max-width: 640px) {
+      .page { width: min(100% - 20px, 900px); margin: 10px auto; }
+      .sheet { border-radius: 12px; }
+      header { padding: 38px 25px 30px; }
+      main { padding: 4px 25px 38px; }
+      footer { padding: 18px 25px; flex-direction: column; }
+      .skills { grid-template-columns: 1fr; }
+      .education-item { grid-template-columns: 1fr; gap: 7px; }
+      .tag { justify-self: start; }
+      nav { gap: 15px; }
+    }
+    @media print {
+      body { background: white; }
+      .page { width: 100%; margin: 0; }
+      .sheet { border: 0; box-shadow: none; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="sheet">
+      <header>
+        <p class="eyebrow">Personal Portfolio · Academic Profile</p>
+        <h1>Yogesh Singh<br>Dhami</h1>
+        <p class="subtitle">BBA Student · Liberty College, Kathmandu, Nepal</p>
+        <p class="intro">
+          An aspiring business professional building a strong foundation in management,
+          communication, and business practice through undergraduate study.
+        </p>
+        <nav aria-label="Page navigation">
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+        </nav>
+      </header>
+
+      <main>
+        <section id="education">
+          <h2>Education</h2>
+          <div class="education-item">
+            <div>
+              <p class="school">Bachelor of Business Administration (BBA)</p>
+              <p class="detail">Liberty College · Kathmandu, Nepal</p>
+              <p class="detail">Currently pursuing undergraduate studies</p>
+            </div>
+            <span class="tag">Running</span>
+          </div>
+          <div class="education-item">
+            <div>
+              <p class="school">Secondary Education Examination (SEE)</p>
+              <p class="detail">Janahit Ma. Vi · Dhuligadha, Sudurpashim Province, Nepal</p>
+            </div>
+            <span class="tag">Completed</span>
+          </div>
+        </section>
+
+        <section id="skills">
+          <h2>Skills</h2>
+          <div class="skills">
+            <div class="skill"><strong>Communication</strong>Clear written and verbal communication</div>
+            <div class="skill"><strong>Teamwork</strong>Collaboration and contributing to group tasks</div>
+            <div class="skill"><strong>Microsoft Office</strong>Basic Word, Excel, and PowerPoint skills</div>
+            <div class="skill"><strong>Presentation</strong>Preparing and delivering class presentations</div>
+            <div class="skill"><strong>Business Fundamentals</strong>Basic understanding of management and marketing</div>
+            <div class="skill"><strong>Accounting & Finance</strong>Foundational financial and accounting knowledge</div>
+            <div class="skill"><strong>Problem Solving</strong>Analytical thinking and practical decision-making</div>
+            <div class="skill"><strong>Time Management</strong>Organizing tasks and meeting deadlines</div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <span>Yogesh Singh Dhami</span>
+        <span>Personal Portfolio</span>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
